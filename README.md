@@ -1,0 +1,1 @@
+# -PYTHON-LAB-6-KHIRE
